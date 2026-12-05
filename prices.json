@@ -10,7 +10,7 @@
     "baseline_price": 13.24,
     "image": "https://m.media-amazon.com/images/I/61lBijrVkNL._SS220_.jpg",
     "last_price": 13.24,
-    "last_seen": "2026-12-03T15:36:06+00:00",
+    "last_seen": "2026-12-05T21:07:22+00:00",
     "price_history": [
       {
         "date": "2026-09-13",
@@ -311,6 +311,10 @@
       {
         "date": "2026-12-03",
         "price": 13.24
+      },
+      {
+        "date": "2026-12-05",
+        "price": 13.24
       }
     ],
     "reference_price": 13.24,
@@ -329,7 +333,7 @@
     "image": "https://m.media-amazon.com/images/I/41ieAByVSwL._SS220_.jpg",
     "last_notified_price": 11.0,
     "last_price": 12.95,
-    "last_seen": "2026-12-03T15:36:06+00:00",
+    "last_seen": "2026-12-05T21:07:22+00:00",
     "price_history": [
       {
         "date": "2026-08-15",
@@ -710,6 +714,10 @@
       {
         "date": "2026-12-03",
         "price": 12.95
+      },
+      {
+        "date": "2026-12-05",
+        "price": 12.95
       }
     ],
     "reference_price": 12.95,
@@ -717,11 +725,11 @@
     "url": "https://www.amazon.es/dp/B0F5QTXB8Z/?coliid=I1QF82IO3Y2NNZ&colid=2UGOORZ8F8TBP&psc=1&ref_=list_c_wl_gv_vv_lig_pi_dp"
   },
   "I28K0LJPSN3GEZ": {
-    "baseline_price": 46.05,
+    "baseline_price": 47.1,
     "image": "https://m.media-amazon.com/images/I/41JSYHPrh8L._SS220_.jpg",
     "last_notified_price": 41.6,
     "last_price": 52.99,
-    "last_seen": "2026-12-03T15:36:06+00:00",
+    "last_seen": "2026-12-05T21:07:22+00:00",
     "price_history": [
       {
         "date": "2026-08-17",
@@ -1114,6 +1122,10 @@
       {
         "date": "2026-12-03",
         "price": 52.99
+      },
+      {
+        "date": "2026-12-05",
+        "price": 52.99
       }
     ],
     "reference_price": 56.99,
@@ -1125,7 +1137,7 @@
     "image": "https://m.media-amazon.com/images/I/51oT1PzXiiL._SS220_.jpg",
     "last_notified_price": 21.01,
     "last_price": 25.42,
-    "last_seen": "2026-12-03T15:36:06+00:00",
+    "last_seen": "2026-12-05T21:07:22+00:00",
     "price_history": [
       {
         "date": "2026-08-24",
@@ -1454,6 +1466,10 @@
       {
         "date": "2026-12-03",
         "price": 25.42
+      },
+      {
+        "date": "2026-12-05",
+        "price": 25.42
       }
     ],
     "reference_price": 25.42,
@@ -1472,7 +1488,7 @@
     "image": "https://m.media-amazon.com/images/I/31D-9VxSJzL._SS220_.jpg",
     "last_notified_price": 38.45,
     "last_price": 38.45,
-    "last_seen": "2026-12-03T15:36:06+00:00",
+    "last_seen": "2026-12-05T21:07:22+00:00",
     "price_history": [
       {
         "date": "2026-08-15",
@@ -1873,6 +1889,10 @@
       {
         "date": "2026-12-03",
         "price": 38.45
+      },
+      {
+        "date": "2026-12-05",
+        "price": 38.45
       }
     ],
     "reference_price": 71.52,
@@ -1883,7 +1903,7 @@
     "baseline_price": 11.89,
     "image": "https://m.media-amazon.com/images/I/51ThYk7UjIL._SS220_.jpg",
     "last_price": 11.89,
-    "last_seen": "2026-12-03T15:36:06+00:00",
+    "last_seen": "2026-12-05T21:07:22+00:00",
     "price_history": [
       {
         "date": "2026-09-13",
@@ -2184,6 +2204,10 @@
       {
         "date": "2026-12-03",
         "price": 11.89
+      },
+      {
+        "date": "2026-12-05",
+        "price": 11.89
       }
     ],
     "reference_price": 11.89,
@@ -2358,8 +2382,8 @@
     "baseline_price": 44.99,
     "image": "https://m.media-amazon.com/images/I/31FxwCD-YjL._SS220_.jpg",
     "last_notified_price": 23.96,
-    "last_price": 30.99,
-    "last_seen": "2026-12-03T15:36:06+00:00",
+    "last_price": 44.99,
+    "last_seen": "2026-12-05T21:07:22+00:00",
     "price_history": [
       {
         "date": "2026-08-19",
@@ -2760,6 +2784,10 @@
       {
         "date": "2026-12-03",
         "price": 30.99
+      },
+      {
+        "date": "2026-12-05",
+        "price": 44.99
       }
     ],
     "reference_price": 44.99,
@@ -2771,7 +2799,7 @@
     "image": "https://m.media-amazon.com/images/I/314F3jOaGFL._SS220_.jpg",
     "last_notified_price": 29.55,
     "last_price": 37.95,
-    "last_seen": "2026-12-03T15:36:06+00:00",
+    "last_seen": "2026-12-05T21:07:22+00:00",
     "price_history": [
       {
         "date": "2026-08-18",
@@ -3004,6 +3032,10 @@
       {
         "date": "2026-12-03",
         "price": 37.95
+      },
+      {
+        "date": "2026-12-05",
+        "price": 37.95
       }
     ],
     "reference_price": 37.95,
@@ -3015,7 +3047,7 @@
     "image": "https://m.media-amazon.com/images/I/31KTeUyrfpL._SS220_.jpg",
     "last_notified_price": 20.39,
     "last_price": 23.99,
-    "last_seen": "2026-12-03T15:36:06+00:00",
+    "last_seen": "2026-12-05T21:07:22+00:00",
     "price_history": [
       {
         "date": "2026-08-19",
@@ -3408,10 +3440,14 @@
       {
         "date": "2026-12-03",
         "price": 23.99
+      },
+      {
+        "date": "2026-12-05",
+        "price": 23.99
       }
     ],
     "reference_price": 23.99,
-    "title": "Omega 3 2000mg (life's\u2122 OMEGA) - Vegan Algae Oil, DHA + EPA 900mg - High Dosage - Branded Raw Material in Triglycerides + Vitamin E - Lab Tested",
+    "title": "Omega 3 2000mg (life's\u2122 OMEGA) - Vegan Algae Oil DHA + EPA 900mg | High dosage in triglycerides with Vitamin E - Laboratory tested and developed in Germany",
     "url": "https://www.amazon.es/dp/B0D178W9H6/?coliid=IOIABYUDQA6B0&colid=2UGOORZ8F8TBP&psc=1&ref_=list_c_wl_gv_vv_lig_pi_dp"
   },
   "IWWJMZ0GLGKXD": {
@@ -3462,11 +3498,11 @@
     "url": "https://www.amazon.es/-/en/dp/B019M2EA3Y/?coliid=IWWJMZ0GLGKXD&colid=2UGOORZ8F8TBP&psc=1&ref_=list_c_wl_gv_vv_lig_pi_dp"
   },
   "IXZ6EKNKBUTJJ": {
-    "baseline_price": 37.7,
+    "baseline_price": 37.45,
     "image": "https://m.media-amazon.com/images/I/51F-USX2jnL._SS220_.jpg",
     "last_notified_price": 26.29,
-    "last_price": 37.2,
-    "last_seen": "2026-12-03T15:36:06+00:00",
+    "last_price": 37.45,
+    "last_seen": "2026-12-05T21:07:22+00:00",
     "price_history": [
       {
         "date": "2026-08-15",
@@ -3875,6 +3911,10 @@
       {
         "date": "2026-12-03",
         "price": 37.2
+      },
+      {
+        "date": "2026-12-05",
+        "price": 37.45
       }
     ],
     "reference_price": 43.94,
